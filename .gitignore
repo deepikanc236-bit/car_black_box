@@ -1,0 +1,16 @@
+build/
+dist/
+*.o
+*.obj
+*.hex
+*.elf
+*.lst
+*.map
+*.cof
+*.p1
+*.cmf
+*.sdb
+*.d
+*.bak
+*.tmp
+.DS_Store
